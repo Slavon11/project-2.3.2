@@ -1,0 +1,13 @@
+.item {
+  font-family: Inter;
+  gap: 12px;
+}
+.button {
+  padding: 0;
+  width: 30px;
+}
+
+.button:active {
+  background: #dee2e6;
+  color: #212529;
+}

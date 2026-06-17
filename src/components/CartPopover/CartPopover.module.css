@@ -1,0 +1,7 @@
+.cart {
+  width: 250px;
+}
+.scroll {
+  max-height: 80vh;
+  overflow-y: auto;
+}

@@ -1,0 +1,9 @@
+.catalog {
+  background: #f3f5fa;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+.catalogGrid {
+  margin: 0 auto;
+  max-width: 1280px;
+}

@@ -1,0 +1,29 @@
+.card {
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+.button {
+  padding: 0;
+  width: 30px;
+}
+
+.button:active {
+  background: #dee2e6;
+  color: #212529;
+}
+
+.addToCart {
+  transition: all 0.2s ease;
+}
+.addToCart:hover {
+  background-color: #d6f0dc !important;
+}
+
+.addToCart:active {
+  background-color: #54b46a !important;
+  color: #ffffff !important;
+}
